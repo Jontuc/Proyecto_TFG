@@ -1,0 +1,40 @@
+# General
+.DS_Store
+Thumbs.db
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.venv/
+env/
+venv/
+ENV/
+build/
+dist/
+*.egg-info/
+.coverage
+coverage.xml
+htmlcov/
+.mypy_cache/
+.pytest_cache/
+
+# FastAPI / Alembic
+alembic/*.pyc
+alembic/versions/__pycache__/
+*.db
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+frontend/.eslintcache
+frontend/.turbo
+frontend/.vite
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
